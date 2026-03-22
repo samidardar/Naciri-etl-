@@ -1,0 +1,14 @@
+[project]
+name = "auxchamps-etl"
+version = "1.0.0"
+description = "Agentic ETL pipeline for Auxchamps — automated dashboard extraction to SharePoint Excel"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

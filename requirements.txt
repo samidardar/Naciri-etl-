@@ -1,0 +1,28 @@
+# === Agentic ETL Pipeline — Auxchamps ===
+# Core Orchestration
+langchain>=0.3.0
+langchain-google-vertexai>=2.0.0
+langgraph>=0.2.0
+
+# Data Validation
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# Browser Automation
+playwright>=1.44.0
+
+# Microsoft Graph API (Excel on SharePoint)
+msal>=1.28.0
+httpx>=0.27.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Observability
+structlog>=24.1.0
+
+# Resilience
+tenacity>=8.3.0
+
+# LangSmith Tracing
+langsmith>=0.1.0
